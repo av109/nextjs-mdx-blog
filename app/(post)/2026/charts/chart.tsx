@@ -25,12 +25,16 @@ const CustomLegend = (props: any) => {
   return (
     <div className="flex flex-wrap justify-center gap-x-7 gap-y-3 mt-6">
       {payload.map((entry: any, index: number) => {
-        const logoUrl = {
-          ai: "/images/charts/vercel-000000.svg",
-          openai: isDark ? "/images/charts/openai-a3a3a3.svg" : "/images/charts/openai-737373.svg",
-          "@anthropic-ai/sdk": "/images/charts/anthropic-c2410c.svg",
-          "@google/genai": "/images/charts/google-ca8a04.svg",
-        }[entry.value];
+        const logoUrl = (
+          {
+            ai: "/images/charts/vercel-000000.svg",
+            openai: isDark
+              ? "/images/charts/openai-a3a3a3.svg"
+              : "/images/charts/openai-737373.svg",
+            "@anthropic-ai/sdk": "/images/charts/anthropic-c2410c.svg",
+            "@google/genai": "/images/charts/google-ca8a04.svg",
+          } as Record<string, string>
+        )[entry.value];
 
         return (
           <a

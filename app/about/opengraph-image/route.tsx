@@ -93,7 +93,7 @@ function font(fontFamily: string) {
   return { fontFamily };
 }
 
-function toArrayBuffer(buffer) {
+function toArrayBuffer(buffer: Buffer) {
   return buffer.buffer.slice(
     buffer.byteOffset,
     buffer.byteOffset + buffer.byteLength

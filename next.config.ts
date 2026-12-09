@@ -1,6 +1,9 @@
-const withMDX = require("@next/mdx")();
+import createMDX from "@next/mdx";
+import type { NextConfig } from "next";
 
-module.exports = withMDX({
+const withMDX = createMDX();
+
+const nextConfig: NextConfig = {
   pageExtensions: ["ts", "tsx", "js", "jsx", "md", "mdx"],
   experimental: {
     mdxRs: true,
@@ -38,7 +41,7 @@ module.exports = withMDX({
       },
     ],
   },
-  redirects() {
+  async redirects() {
     return [
       {
         source: "/essays/:nested*",
@@ -52,4 +55,6 @@ module.exports = withMDX({
       },
     ];
   },
-});
+};
+
+export default withMDX(nextConfig);

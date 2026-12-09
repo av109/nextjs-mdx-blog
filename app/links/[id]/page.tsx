@@ -9,7 +9,9 @@ export default async function Link(props: {
 }) {
   const searchParams = await props.searchParams;
   const params = await props.params;
-  const link = Object.hasOwn(links, params.id) ? links[params.id] : null;
+  const link = Object.hasOwn(links, params.id)
+    ? links[params.id as keyof typeof links]
+    : null;
 
   if (link == null) {
     return notFound();
@@ -32,7 +34,7 @@ export async function generateMetadata({
 }) {
   const { id } = await params;
   if (!Object.hasOwn(links, id)) notFound();
-  const item = links[id];
+  const item = links[id as keyof typeof links];
   return {
     title: item.title,
     description: item.description,

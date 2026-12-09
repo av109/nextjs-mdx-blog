@@ -1,14 +1,15 @@
 import Link from "next/link";
+import type { ReactNode } from "react";
 import { A } from "./a";
 import { P } from "./p";
 
-export const FootNotes = ({ children }) => (
+export const FootNotes = ({ children }: { children?: ReactNode }) => (
   <div className="text-base before:w-[200px] before:m-auto before:content[''] before:border-t before:border-gray-300 dark:before:border-[#444] before:block before:my-10">
     {children}
   </div>
 );
 
-export const Ref = ({ id }) => (
+export const Ref = ({ id }: { id: string | number }) => (
   <Link
     href={`#f${id}`}
     id={`s${id}`}
@@ -18,7 +19,13 @@ export const Ref = ({ id }) => (
   </Link>
 );
 
-export const FootNote = ({ id, children }) => (
+export const FootNote = ({
+  id,
+  children,
+}: {
+  id: string | number;
+  children?: ReactNode;
+}) => (
   <P>
     {id}.{" "}
     <A href={`#s${id}`} id={`f${id}`} className="no-underline">

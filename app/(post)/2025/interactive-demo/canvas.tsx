@@ -9,11 +9,20 @@ export function Demo() {
     rootMargin: "250px 0px 500px 0px",
   });
 
-  const onIframe = iframe => {
+  const onIframe = (
+    iframe: (HTMLIFrameElement & { __written?: boolean }) | null
+  ) => {
     if (iframe != null) {
       if (iframe.__written) return;
-      const win = iframe.contentWindow;
+      const win = iframe.contentWindow as
+        | (Window & {
+            a?: CanvasRenderingContext2D | null;
+            b?: HTMLElement;
+            c?: HTMLCanvasElement;
+          })
+        | null;
       const doc = iframe.contentDocument;
+      if (!win || !doc) return;
       doc.open();
       doc.write('<!doctype html><head><meta charset="utf-8"><body>');
       const style = doc.createElement("style");
@@ -30,10 +39,12 @@ export function Demo() {
       demo.textContent = DEMO_CODE;
       doc.body.appendChild(demo);
 
+      const currentWin = win;
+      const currentDoc = doc;
       function onResize() {
-        const sw = doc.documentElement.clientWidth;
-        const sh = doc.documentElement.clientHeight;
-        win.scrollTo({
+        const sw = currentDoc.documentElement.clientWidth;
+        const sh = currentDoc.documentElement.clientHeight;
+        currentWin.scrollTo({
           left: (560 - sw) / 2,
           top: (560 - sh) / 2,
         });

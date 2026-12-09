@@ -1,5 +1,6 @@
 import { defineConfig, globalIgnores } from "eslint/config";
 import next from "eslint-config-next/core-web-vitals";
+
 export default defineConfig([
   ...next,
   globalIgnores([".next/**", "public/pure-ui-demo.js", "next-env.d.ts"]),

@@ -1,6 +1,10 @@
 const API_ENDPOINT = "https://www.notion.so/api/v3";
 
-export default async function rpc(fnName, body, retries = 3) {
+export default async function rpc(
+  fnName: string,
+  body: Record<string, unknown>,
+  retries = 3
+) {
   const url = `${API_ENDPOINT}/${fnName}`;
   for (let attempt = 0; attempt < retries; attempt++) {
     const res = await fetch(url, {
@@ -24,24 +28,26 @@ export default async function rpc(fnName, body, retries = 3) {
   }
 }
 
-function getJSONHeaders(res) {
-  const headers = {};
+function getJSONHeaders(res: Response) {
+  const headers: Record<string, string> = {};
   res.headers.forEach((value, key) => {
     headers[key] = value;
   });
   return JSON.stringify(headers);
 }
 
-function getBodyOrNull(res) {
+function getBodyOrNull(res: Response) {
   try {
     return res.text();
-  } catch (err) {
+  } catch {
     return null;
   }
 }
 
-export function getCollectionSchemaNameIndex(collectionSchema) {
-  const names = {};
+export function getCollectionSchemaNameIndex(
+  collectionSchema: Record<string, { name: string }>
+) {
+  const names: Record<string, string> = {};
   for (const id in collectionSchema) {
     const nameKey = collectionSchema[id].name;
     if (nameKey in names) {
@@ -54,16 +60,16 @@ export function getCollectionSchemaNameIndex(collectionSchema) {
   return names;
 }
 
-async function getError(url, res) {
+async function getError(url: string, res: Response) {
   return `Notion API error for URL ${url} (${res.status}) \n${getJSONHeaders(
     res
   )}\n ${await getBodyOrNull(res)}`;
 }
 
-export function loadPageChunk(body) {
+export function loadPageChunk(body: Record<string, unknown>) {
   return rpc("loadPageChunk", body);
 }
 
-export function queryCollection(body) {
+export function queryCollection(body: Record<string, unknown>) {
   return rpc("queryCollection", body);
 }
