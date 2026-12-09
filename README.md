@@ -71,3 +71,38 @@ Push the directory to Git, import it into Vercel using the Next.js preset, selec
 Enable Analytics and Speed Insights in the Vercel project dashboard for those integrations. Each short link in links.json has a destination, title, description and preview image. The special destination $source reads the source URL from site.config.ts. Visit /links/charts in a browser to follow the redirect, or /links/charts?bot=1 to inspect the preview metadata.
 
 See FEATURES.md for the file-by-file checklist.
+
+
+# Next.js MDX Blog Starter
+
+A small blog starter for people who want to write in Markdown and occasionally put a React component inside a post. It uses the Next.js App Router, TypeScript, and Tailwind CSS.
+
+Each article lives in its own folder. The MDX, components, and data for that article stay together. For example, the [charts post](app/%28post%29/2026/charts/) keeps the article, its Recharts line chart, and the JSON behind it in one place.
+
+## Run it locally
+
+Use Node.js 24.12 or newer and pnpm.
+
+```sh
+pnpm install
+pnpm dev
+```
+
+Open `http://localhost:3000`. You can run the blog without setting up any external services.
+
+## Examples worth opening
+
+| If you want to… | Open this post |
+| --- | --- |
+| Embed a tweet or YouTube video | [Tweets and videos](app/%28post%29/2026/tweets-and-videos/page.mdx) |
+| Add a chart and a comparison table | [Charts](app/%28post%29/2026/charts/) |
+| Show captioned pictures, wide figures, or a GIF | [Images and figures](app/%28post%29/2026/images-and-figures/page.mdx) |
+| Build a gallery from a local data file | [Books I recommend](app/%28post%29/2025/books-i-recommend/) |
+| Run an interactive demo inside an article | [Interactive demo](app/%28post%29/2025/interactive-demo/) |
+| Add heading links, code snippets, or footnotes | [Typography playground](app/%28post%29/2026/typography-playground/page.mdx) |
+
+## Make it yours
+
+Start with [site.config.ts](site.config.ts) to change the site name, author details, and social links. To publish a post, create `app/(post)/YEAR/your-slug/page.mdx` and add its title, date, and slug to [app/posts.json](app/posts.json).
+
+The blog includes automatic dark mode, an Atom feed, and generated social preview images. If you want live view counts, connect Upstash Redis using the variables in [.env.example](.env.example).
