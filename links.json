@@ -1,0 +1,14 @@
+{
+  "source": {
+    "title": "Source",
+    "description": "Project source",
+    "link": "$source",
+    "image": "/opengraph-image"
+  },
+  "charts": {
+    "title": "Charts",
+    "description": "A chart with sample series",
+    "link": "/2026/charts",
+    "image": "/og/charts"
+  }
+}

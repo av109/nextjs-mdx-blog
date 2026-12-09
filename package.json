@@ -1,0 +1,59 @@
+{
+  "name": "notebook-mdx",
+  "license": "MIT",
+  "dependencies": {
+    "@mdx-js/react": "3.1.1",
+    "@next/mdx": "16.5.1",
+    "@upstash/redis": "1.41.1",
+    "@vercel/analytics": "2.0.1",
+    "@vercel/speed-insights": "2.1.1",
+    "comma-number": "2.1.0",
+    "geist": "1.9.2",
+    "image-size": "2.3.0",
+    "load-script": "2.0.0",
+    "next": "16.5.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-intersection-observer": "11.0.1",
+    "react-tweet": "3.3.1",
+    "react-wrap-balancer": "1.1.1",
+    "react-youtube": "10.1.0",
+    "recharts": "3.11.3",
+    "swr": "2.5.1",
+    "time-ago": "0.2.1",
+    "@mdx-js/loader": "3.1.1",
+    "@mdx-js/mdx": "3.1.1"
+  },
+  "devDependencies": {
+    "@types/comma-number": "2.1.2",
+    "@types/node": "26.6.11",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "autoprefixer": "10.7.1",
+    "postcss": "8.5.34",
+    "prettier": "3.10.2",
+    "tailwindcss": "4.3.5",
+    "typescript": "npm:@typescript/typescript6@6.0.2",
+    "@tailwindcss/postcss": "4.3.5",
+    "eslint": "10.16.0",
+    "eslint-config-next": "16.5.1",
+    "@types/mdx": "2.0.14",
+    "@typescript/native": "npm:typescript@7.0.2"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "postinstall": "node ./fonts/init.mjs",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit"
+  },
+  "prettier": {
+    "arrowParens": "avoid"
+  },
+  "private": true,
+  "packageManager": "pnpm@12.28.0",
+  "engines": {
+    "node": ">=24.12.0"
+  }
+}

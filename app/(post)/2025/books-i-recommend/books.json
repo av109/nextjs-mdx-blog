@@ -1,0 +1,50 @@
+[
+  {
+    "Name": "Pride and Prejudice",
+    "URL": "https://www.gutenberg.org/ebooks/1342",
+    "Image": "/images/books-i-recommend/1342.png",
+    "Votes": 8
+  },
+  {
+    "Name": "Frankenstein",
+    "URL": "https://www.gutenberg.org/ebooks/84",
+    "Image": "/images/books-i-recommend/84.png",
+    "Votes": 7
+  },
+  {
+    "Name": "A Tale of Two Cities",
+    "URL": "https://www.gutenberg.org/ebooks/98",
+    "Image": "/images/books-i-recommend/98.png",
+    "Votes": 6
+  },
+  {
+    "Name": "Moby-Dick",
+    "URL": "https://www.gutenberg.org/ebooks/2701",
+    "Image": "/images/books-i-recommend/2701.png",
+    "Votes": 5
+  },
+  {
+    "Name": "Persuasion",
+    "URL": "https://www.gutenberg.org/ebooks/105",
+    "Image": "/images/books-i-recommend/105.png",
+    "Votes": 4
+  },
+  {
+    "Name": "Emma",
+    "URL": "https://www.gutenberg.org/ebooks/158",
+    "Image": "/images/books-i-recommend/158.png",
+    "Votes": 3
+  },
+  {
+    "Name": "Treasure Island",
+    "URL": "https://www.gutenberg.org/ebooks/120",
+    "Image": "/images/books-i-recommend/120.png",
+    "Votes": 2
+  },
+  {
+    "Name": "The Secret Garden",
+    "URL": "https://www.gutenberg.org/ebooks/17396",
+    "Image": "/images/books-i-recommend/17396.png",
+    "Votes": 1
+  }
+]

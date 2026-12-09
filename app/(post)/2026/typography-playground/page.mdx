@@ -1,0 +1,49 @@
+import { Table, THead, TBody, TR, TH, TD } from "@/app/(post)/components/table"
+
+
+export const metadata = {
+  "title": "Typography playground",
+  "description": "A page of type samples and measurements.",
+  "openGraph": {
+    "title": "Typography playground",
+    "description": "A page of type samples and measurements.",
+    "images": [
+      "/og/typography-playground"
+    ]
+  }
+}
+
+A notebook page can hold **bold words**, *italics*, and `inline code`. Jump to the [table](#table) or read [About](/about).
+
+# First heading [#first]
+
+## A short list [#list]
+
+- Pencil
+- Ruler
+
+### Two steps [#steps]
+
+1. Measure the sheet.
+2. Mark the halfway point.
+
+> Fold a sheet once and its centre is easy to find.
+
+<Callout emoji="✎">Keep the ruler beside the page.</Callout>
+
+```js
+const width = 24;
+const midpoint = width / 2;
+```
+
+<Snippet caption="A short calculation.">{'24 / 2 = 12'}</Snippet>
+
+## Measurements [#table]
+
+<Table><THead><TR><TH>Sheet</TH><TH>Width</TH></TR></THead><TBody><TR><TD>A</TD><TD>24 cm</TD></TR><TR><TD>B</TD><TD>18 cm</TD></TR></TBody></Table>
+
+The first measurement was taken before folding.<Ref id="1" />
+
+***
+
+<FootNotes><FootNote id="1">The sheet was lying flat on the table.</FootNote></FootNotes>

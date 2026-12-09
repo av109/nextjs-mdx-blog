@@ -1,0 +1,121 @@
+[
+  {
+    "date": "2025-08-04",
+    "openai": 2450000,
+    "ai": 1030000,
+    "@anthropic-ai/sdk": 950000,
+    "@google/genai": 620000
+  },
+  {
+    "date": "2025-08-11",
+    "openai": 2589000,
+    "ai": 1041500,
+    "@anthropic-ai/sdk": 1019000,
+    "@google/genai": 702500
+  },
+  {
+    "date": "2025-08-18",
+    "openai": 2728000,
+    "ai": 1076000,
+    "@anthropic-ai/sdk": 1088000,
+    "@google/genai": 785000
+  },
+  {
+    "date": "2025-08-25",
+    "openai": 2867000,
+    "ai": 1133500,
+    "@anthropic-ai/sdk": 1157000,
+    "@google/genai": 867500
+  },
+  {
+    "date": "2025-09-01",
+    "openai": 3006000,
+    "ai": 1214000,
+    "@anthropic-ai/sdk": 1226000,
+    "@google/genai": 950000
+  },
+  {
+    "date": "2025-09-08",
+    "openai": 3145000,
+    "ai": 1317500,
+    "@anthropic-ai/sdk": 1295000,
+    "@google/genai": 1032500
+  },
+  {
+    "date": "2025-09-15",
+    "openai": 3284000,
+    "ai": 1444000,
+    "@anthropic-ai/sdk": 1364000,
+    "@google/genai": 1115000
+  },
+  {
+    "date": "2025-09-22",
+    "openai": 3423000,
+    "ai": 1593500,
+    "@anthropic-ai/sdk": 1433000,
+    "@google/genai": 1197500
+  },
+  {
+    "date": "2025-09-29",
+    "openai": 3562000,
+    "ai": 1766000,
+    "@anthropic-ai/sdk": 1502000,
+    "@google/genai": 1280000
+  },
+  {
+    "date": "2025-10-06",
+    "openai": 3701000,
+    "ai": 1961500,
+    "@anthropic-ai/sdk": 1571000,
+    "@google/genai": 1362500
+  },
+  {
+    "date": "2025-10-13",
+    "openai": 3840000,
+    "ai": 2180000,
+    "@anthropic-ai/sdk": 1640000,
+    "@google/genai": 1445000
+  },
+  {
+    "date": "2025-10-20",
+    "openai": 3979000,
+    "ai": 2421500,
+    "@anthropic-ai/sdk": 1709000,
+    "@google/genai": 1527500
+  },
+  {
+    "date": "2025-10-27",
+    "openai": 4118000,
+    "ai": 2686000,
+    "@anthropic-ai/sdk": 1778000,
+    "@google/genai": 1610000
+  },
+  {
+    "date": "2025-11-03",
+    "openai": 4257000,
+    "ai": 2973500,
+    "@anthropic-ai/sdk": 1847000,
+    "@google/genai": 1692500
+  },
+  {
+    "date": "2025-11-10",
+    "openai": 4396000,
+    "ai": 3284000,
+    "@anthropic-ai/sdk": 1916000,
+    "@google/genai": 1775000
+  },
+  {
+    "date": "2025-11-17",
+    "openai": 4535000,
+    "ai": 3617500,
+    "@anthropic-ai/sdk": 1985000,
+    "@google/genai": 1857500
+  },
+  {
+    "date": "2025-11-24",
+    "openai": 4674000,
+    "ai": 3974000,
+    "@anthropic-ai/sdk": 2054000,
+    "@google/genai": 1940000
+  }
+]

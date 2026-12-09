@@ -1,0 +1,17 @@
+import NextImage from "next/image"
+import { site } from "@/site.config"
+
+export const metadata = {title: "About", description: site.description, openGraph:{title:site.name,description:site.description,images:["/about/opengraph-image"]}}
+
+# About
+
+<a href={site.social.profile} target="_blank"><NextImage src={site.aboutPhoto} alt={site.name} width={384} height={384} className="rounded-full bg-gray-100 block mt-2 mb-5 w-48 h-48 mx-auto sm:float-right sm:ml-5 sm:mb-5 object-contain object-bottom" priority /></a>
+
+{site.description}
+
+I keep this notebook for small experiments that are easier to understand when you can see them on a page.
+
+## Inside the notebook
+
+- [Charts and sample data](/2026/charts)
+- [Books from the shelf](/2025/books-i-recommend)
