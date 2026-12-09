@@ -4,12 +4,11 @@
 import Link from "next/link";
 import { Suspense } from "react";
 import useSWR from "swr";
-
-
+import type { Post } from "@/app/get-posts";
 
 const fetcher = (url: string) => fetch(url).then(res => res.json());
 
-export function Posts({ posts: initialPosts }) {
+export function Posts({ posts: initialPosts }: { posts: Post[] }) {
   const { data: posts } = useSWR("/api/posts", fetcher, {
     fallbackData: initialPosts,
     refreshInterval: 5000,
@@ -24,7 +23,7 @@ export function Posts({ posts: initialPosts }) {
   );
 }
 
-function List({ posts }) {
+function List({ posts }: { posts: Post[] }) {
   return (
     <ul>
       {posts.map((post, i: number) => {

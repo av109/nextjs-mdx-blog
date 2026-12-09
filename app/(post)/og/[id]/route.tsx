@@ -29,7 +29,10 @@ const geistMono = readFileSync(
   join(fontsDir, "geist-mono-regular.ttf")
 );
 
-export async function GET(_req: Request, props) {
+export async function GET(
+  _req: Request,
+  props: { params: Promise<{ id: string }> }
+) {
   const params = await props.params;
 
   const { id } = params;

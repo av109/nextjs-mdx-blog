@@ -1,4 +1,12 @@
-export function Figure({ wide = false, children }) {
+import type { ReactNode } from "react";
+
+export function Figure({
+  wide = false,
+  children,
+}: {
+  wide?: boolean;
+  children?: ReactNode;
+}) {
   return (
     <div
       className={`

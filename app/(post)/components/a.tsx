@@ -1,6 +1,11 @@
 import Link from "next/link";
+import type { AnchorHTMLAttributes, ReactNode } from "react";
 
-export function A({ children, className = "", href = "", ...props }) {
+interface AProps extends AnchorHTMLAttributes<HTMLAnchorElement> {
+  children?: ReactNode;
+}
+
+export function A({ children, className = "", href = "", ...props }: AProps) {
   if (!href) return <span className={className}>{children}</span>;
   if (href[0] === "#") {
     return (

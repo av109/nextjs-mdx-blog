@@ -71,7 +71,15 @@ export function Header({ posts }: { posts: Post[] }) {
   );
 }
 
-function Views({ id, mutate, defaultValue }) {
+function Views({
+  id,
+  mutate,
+  defaultValue,
+}: {
+  id: string;
+  mutate: (data?: Post) => void;
+  defaultValue: string;
+}) {
   const views = defaultValue;
   const didLogViewRef = useRef(false);
 

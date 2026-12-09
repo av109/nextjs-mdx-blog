@@ -67,7 +67,7 @@ async function getData() {
   const blockIds: string[] =
     reducerResults.collection_group_results.blockIds ?? [];
 
-  function toPlainText(val) {
+  function toPlainText(val: [Array<string | [unknown, string]>]) {
     return val[0]
       .map(v => {
         if (typeof v === "string") {
@@ -75,6 +75,7 @@ async function getData() {
         } else if (Array.isArray(v)) {
           return v[1];
         }
+        return "";
       })
       .join(" ")
       .trim();
@@ -120,7 +121,23 @@ async function getData() {
     .filter(Boolean) as any[];
 }
 
-function Book({ URL, Name, Image: ImageURL, ASIN, Votes, priority = false }) {
+interface BookProps {
+  URL: string;
+  Name: string;
+  Image?: string | null;
+  ASIN?: string;
+  Votes: number;
+  priority?: boolean;
+}
+
+function Book({
+  URL,
+  Name,
+  Image: ImageURL,
+  ASIN,
+  Votes,
+  priority = false,
+}: BookProps) {
   return (
     <main className="text-sm flex flex-col items-center bg-neutral-100 dark:bg-[#333]">
       <a

@@ -21,10 +21,12 @@ export function Diagram() {
   );
 }
 
+import type { SVGProps } from "react";
+
 const DIAGRAM_FONT =
   '"SFMono-Regular", Consolas, "Liberation Mono", Menlo, Courier, monospace';
 
-function SVG(props) {
+function SVG(props: SVGProps<SVGSVGElement>) {
   return (
     <svg width={827} height={655} {...props}>
       <g fill="none" fillRule="evenodd">

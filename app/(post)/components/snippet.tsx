@@ -1,6 +1,17 @@
+import type { ReactNode } from "react";
 import { Caption } from "./caption";
 
-export const Snippet = ({ children, scroll = true, caption = null }) => (
+interface SnippetProps {
+  children?: ReactNode;
+  scroll?: boolean;
+  caption?: ReactNode;
+}
+
+export const Snippet = ({
+  children,
+  scroll = true,
+  caption = null,
+}: SnippetProps) => (
   <div className="my-6">
     <pre
       className={`
