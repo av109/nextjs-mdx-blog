@@ -1,6 +1,8 @@
-# Field Notes — MDX notebook
+# Field Notes — MDX blog
 
-A Next.js App Router blog. Articles are MDX files. There are six English examples, a Japanese version of the images article, and a separate component playground. No external account is needed to start writing.
+A Next.js blog for writing articles alongside the code. Start with an example post, change a paragraph and see it update locally. The examples include charts, image galleries and embedded tweets. You can write without setting up Redis.
+
+For site details, edit `site.config.ts`. To change how article elements render, open `mdx-components.ts`. The component playground is a useful place to try a layout before putting it in a post.
 
 ## Run it
 
